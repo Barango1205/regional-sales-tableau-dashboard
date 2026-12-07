@@ -7,7 +7,7 @@ and a four-point Tableau Story.
 
 ## Dashboard preview
 
-![Regional Sales & Employee Ratings dashboard showing all four regions](dashboard-preview.01png)
+![Regional Sales & Employee Ratings dashboard showing all four regions](dashboard-preview.01.png)
 
 [Explore the interactive Tableau Story](https://public.tableau.com/app/profile/precious.attoni/viz/RegionalSalesEmployeeRatings_17966548609510/Story1)
 
